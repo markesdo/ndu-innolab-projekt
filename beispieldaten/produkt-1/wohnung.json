@@ -1,0 +1,35 @@
+{
+  "hinweis": "Beispieldaten für den Prototyp – erfunden, keine echte Wohnung, keine echten Personen.",
+  "wohnung": {
+    "id": "top-7",
+    "titel": "Top 7 · 2 Zimmer · 58 m²",
+    "adresse": "Musterstraße 12, 1100 Wien (erfunden)",
+    "link": "/wohnung/top-7",
+    "grundriss": "grundriss.svg",
+    "raeume": [
+      { "name": "Wohnzimmer", "flaeche_m2": 22 },
+      { "name": "Schlafzimmer", "flaeche_m2": 15 },
+      { "name": "Küche", "flaeche_m2": 9 },
+      { "name": "Flur", "flaeche_m2": 6 },
+      { "name": "Bad", "flaeche_m2": 6 }
+    ],
+    "moebel": [
+      { "id": "moebel-sofa", "name": "Sofa „Lund“, dreisitzig", "raum": "Wohnzimmer", "breite_cm": 220, "tiefe_cm": 95, "hoehe_cm": 82 },
+      { "id": "moebel-couchtisch", "name": "Couchtisch Eiche, rund", "raum": "Wohnzimmer", "breite_cm": 80, "tiefe_cm": 80, "hoehe_cm": 40 },
+      { "id": "moebel-sessel", "name": "Sessel, Bouclé", "raum": "Wohnzimmer", "breite_cm": 75, "tiefe_cm": 80, "hoehe_cm": 78 },
+      { "id": "moebel-sideboard", "name": "Sideboard, weiß", "raum": "Wohnzimmer", "breite_cm": 180, "tiefe_cm": 45, "hoehe_cm": 75 },
+      { "id": "moebel-esstisch", "name": "Esstisch für vier", "raum": "Wohnzimmer", "breite_cm": 140, "tiefe_cm": 80, "hoehe_cm": 75 },
+      { "id": "moebel-stehlampe", "name": "Stehlampe, Messing", "raum": "Wohnzimmer", "breite_cm": 40, "tiefe_cm": 40, "hoehe_cm": 160 },
+      { "id": "moebel-bett", "name": "Doppelbett mit Kopfteil", "raum": "Schlafzimmer", "breite_cm": 160, "tiefe_cm": 200, "hoehe_cm": 95 },
+      { "id": "moebel-nachttisch", "name": "Nachttisch", "raum": "Schlafzimmer", "breite_cm": 45, "tiefe_cm": 40, "hoehe_cm": 50 },
+      { "id": "moebel-kleiderschrank", "name": "Kleiderschrank, zwei Türen", "raum": "Schlafzimmer", "breite_cm": 120, "tiefe_cm": 60, "hoehe_cm": 220 },
+      { "id": "moebel-kuechenzeile", "name": "Küchenzeile mit Kühlschrank", "raum": "Küche", "breite_cm": 280, "tiefe_cm": 60, "hoehe_cm": 90 },
+      { "id": "moebel-garderobe", "name": "Garderobe mit Bank", "raum": "Flur", "breite_cm": 100, "tiefe_cm": 35, "hoehe_cm": 180 }
+    ]
+  },
+  "beratung": {
+    "termine": ["Mo 14.12., 10:00", "Mo 14.12., 15:00", "Mi 16.12., 11:00", "Fr 18.12., 16:00"],
+    "felder": ["Name", "Telefonnummer"],
+    "bestaetigung": "Danke! Ihre Anfrage für {termin} ist angekommen. Wir rufen Sie an, um den Termin zu bestätigen."
+  }
+}

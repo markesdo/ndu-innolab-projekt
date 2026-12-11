@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" font-family="system-ui, sans-serif">
+  <title>Beispiel: eingerichteter 2D-Grundriss, Top 7, 2 Zimmer, 58 m² (Beispieldaten, nicht echt)</title>
+  <!-- Maßstab: 100 px = 1 m. Jedes Möbel hat id="moebel-…" und data-masse (B × T × H in cm) zum Antippen. -->
+  <rect x="0" y="0" width="1000" height="700" fill="#ffffff"/>
+  <g fill="none" stroke="#222" stroke-width="8">
+    <rect x="20" y="20" width="960" height="660"/>
+    <line x1="560" y1="20" x2="560" y2="420"/>
+    <line x1="20" y1="420" x2="420" y2="420"/>
+    <line x1="560" y1="420" x2="980" y2="420"/>
+    <line x1="420" y1="420" x2="420" y2="680"/>
+    <line x1="700" y1="420" x2="700" y2="680"/>
+  </g>
+  <g fill="#ffffff" stroke="none">
+    <rect x="556" y="180" width="8" height="90"/>
+    <rect x="300" y="416" width="90" height="8"/>
+    <rect x="600" y="416" width="80" height="8"/>
+    <rect x="740" y="416" width="90" height="8"/>
+  </g>
+  <g font-size="22" fill="#666">
+    <text x="40" y="55">Wohnzimmer · 22 m²</text>
+    <text x="580" y="55">Schlafzimmer · 15 m²</text>
+    <text x="40" y="455">Küche · 9 m²</text>
+    <text x="440" y="455">Flur · 6 m²</text>
+    <text x="720" y="455">Bad · 6 m²</text>
+  </g>
+  <g stroke="#555" stroke-width="2" font-size="16" fill="#333">
+    <g id="moebel-sofa" data-name="Sofa „Lund“, dreisitzig" data-masse="220 × 95 × 82 cm"><rect x="60" y="300" width="220" height="95" rx="12" fill="#d9c8b4"/><text x="120" y="353" stroke="none">Sofa</text></g>
+    <g id="moebel-couchtisch" data-name="Couchtisch Eiche, rund" data-masse="80 × 80 × 40 cm"><circle cx="170" cy="220" r="40" fill="#c9a77c"/><text x="135" y="225" stroke="none">Tisch</text></g>
+    <g id="moebel-sessel" data-name="Sessel, Bouclé" data-masse="75 × 80 × 78 cm"><rect x="330" y="180" width="75" height="80" rx="14" fill="#e8e2d6"/><text x="338" y="225" stroke="none">Sessel</text></g>
+    <g id="moebel-sideboard" data-name="Sideboard, weiß" data-masse="180 × 45 × 75 cm"><rect x="60" y="80" width="180" height="45" fill="#f1f1f1"/><text x="110" y="108" stroke="none">Sideboard</text></g>
+    <g id="moebel-esstisch" data-name="Esstisch für vier" data-masse="140 × 80 × 75 cm"><rect x="360" y="300" width="140" height="80" fill="#c9a77c"/><text x="385" y="345" stroke="none">Esstisch</text></g>
+    <g id="moebel-stehlampe" data-name="Stehlampe, Messing" data-masse="40 × 40 × 160 cm"><circle cx="300" cy="110" r="20" fill="#f3d98b"/></g>
+    <g id="moebel-bett" data-name="Doppelbett mit Kopfteil" data-masse="160 × 200 × 95 cm"><rect x="680" y="120" width="160" height="200" rx="6" fill="#dfe7ef"/><text x="725" y="225" stroke="none">Bett</text></g>
+    <g id="moebel-kleiderschrank" data-name="Kleiderschrank, zwei Türen" data-masse="120 × 60 × 220 cm"><rect x="840" y="340" width="120" height="60" fill="#ece5da"/><text x="855" y="375" stroke="none">Schrank</text></g>
+    <g id="moebel-nachttisch" data-name="Nachttisch" data-masse="45 × 40 × 50 cm"><rect x="630" y="120" width="45" height="40" fill="#c9a77c"/></g>
+    <g id="moebel-kuechenzeile" data-name="Küchenzeile mit Kühlschrank" data-masse="280 × 60 × 90 cm"><rect x="40" y="610" width="280" height="60" fill="#e5e5e5"/><text x="120" y="645" stroke="none">Küchenzeile</text></g>
+    <g id="moebel-garderobe" data-name="Garderobe mit Bank" data-masse="100 × 35 × 180 cm"><rect x="440" y="630" width="100" height="35" fill="#ece5da"/><text x="450" y="653" stroke="none">Garderobe</text></g>
+  </g>
+</svg>
