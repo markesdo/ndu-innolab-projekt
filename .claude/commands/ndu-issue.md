@@ -13,6 +13,6 @@ Fehlt eine Kennung, frag danach und warte. Wähl nie selbst ein Issue.
 4. Zum Schluss, in einfachen Worten:
    - die lokale Adresse und die Vorschau-Adresse von Vercel,
    - je Akzeptanzkriterium, was die Person in der Vorschau sehen soll,
-   - der Satz: „Prüf die Vorschau im Browser (für die Handy-Ansicht das Fenster schmal ziehen). Passt alles: /ndu-merge. Sonst sag mir in deinen Worten, was anders sein soll – sonst ändere ich nichts.“
+   - der Satz: „Prüf die Vorschau im Browser (Handy-Ansicht: ⌥⌘I, dann ⇧⌘M). Passt alles: /ndu-merge. Sonst sag mir in deinen Worten, was anders sein soll – sonst ändere ich nichts.“
 
 Nicht mergen. Kein nächstes Issue beginnen.
