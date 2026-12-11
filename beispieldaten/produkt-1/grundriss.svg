@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" font-family="system-ui, -apple-system, sans-serif">
   <title>Beispiel: eingerichteter 2D-Grundriss, Top 7, 2 Zimmer, 60 m² (Beispieldaten, nicht echt)</title>
-  <!-- Maßstab: 100 Einheiten = 1 m. Jedes Möbel ist eine Gruppe id="moebel-…" mit einem Pin (Nummer = "nr" in wohnung.json). Name, Maße und Platz stehen nur in wohnung.json. Der unsichtbare Kreis class="tippflaeche" (r 45) ist die Tippfläche, auf dem Handy etwa 44 px. -->
+  <!-- Maßstab: 100 Einheiten = 1 m. Das Bild ist nur der Plan, ohne Pins. Die App zeichnet die Pins darüber, aus "pin" (x, y in diesen Einheiten) in wohnung.json – so funktioniert später auch ein exportiertes PNG als Plan. -->
   <rect width="700" height="1000" fill="#ffffff"/>
   <g stroke="none">
     <rect x="30" y="30" width="640" height="450" fill="#f6f1ea"/>
@@ -62,74 +62,41 @@
     <g id="moebel-sofa" class="moebel" data-nr="1">
       <rect x="90" y="38" width="240" height="95" rx="12" fill="#d9c8b4"/>
       <rect x="90" y="38" width="240" height="24" rx="10" fill="#c9b49c"/>
-      <circle class="tippflaeche" cx="210" cy="95" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="210" cy="95" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="210" y="103" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">1</text>
     </g>
     <g id="moebel-couchtisch" class="moebel" data-nr="2">
       <circle cx="210" cy="220" r="40" fill="#c9a77c"/>
-      <circle class="tippflaeche" cx="210" cy="220" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="210" cy="220" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="210" y="228" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">2</text>
     </g>
     <g id="moebel-sessel" class="moebel" data-nr="3">
       <rect x="300" y="190" width="75" height="80" rx="14" fill="#e8e2d6"/>
-      <circle class="tippflaeche" cx="337" cy="230" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="337" cy="230" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="337" y="238" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">3</text>
     </g>
     <g id="moebel-stehlampe" class="moebel" data-nr="4">
       <circle cx="60" cy="62" r="20" fill="#e3c77a"/>
-      <circle class="tippflaeche" cx="60" cy="62" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="60" cy="62" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="60" y="70" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">4</text>
     </g>
     <g id="moebel-esstisch" class="moebel" data-nr="5">
       <rect x="470" y="210" width="45" height="45" rx="6" fill="#d8bf98"/><rect x="470" y="345" width="45" height="45" rx="6" fill="#d8bf98"/><rect x="525" y="210" width="45" height="45" rx="6" fill="#d8bf98"/><rect x="525" y="345" width="45" height="45" rx="6" fill="#d8bf98"/>
       <rect x="450" y="260" width="140" height="80" rx="4" fill="#c9a77c"/>
-      <circle class="tippflaeche" cx="520" cy="300" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="520" cy="300" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="520" y="308" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">5</text>
     </g>
     <g id="moebel-sideboard" class="moebel" data-nr="6">
       <rect x="619" y="60" width="45" height="180" fill="#f4f4f4"/>
-      <circle class="tippflaeche" cx="641" cy="150" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="641" cy="150" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="641" y="158" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">6</text>
     </g>
     <g id="moebel-bett" class="moebel" data-nr="7">
       <rect x="464" y="640" width="200" height="160" rx="6" fill="#efe9df"/>
       <rect x="650" y="640" width="14" height="160" fill="#b89f80"/>
       <rect x="600" y="652" width="44" height="64" rx="8" fill="#ffffff"/><rect x="600" y="724" width="44" height="64" rx="8" fill="#ffffff"/>
-      <circle class="tippflaeche" cx="545" cy="720" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="545" cy="720" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="545" y="728" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">7</text>
     </g>
     <g id="moebel-nachttisch" class="moebel" data-nr="8">
       <rect x="624" y="590" width="40" height="45" fill="#c9a77c"/>
-      <circle class="tippflaeche" cx="644" cy="612" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="644" cy="612" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="644" y="620" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">8</text>
     </g>
     <g id="moebel-kleiderschrank" class="moebel" data-nr="9">
       <rect x="430" y="904" width="120" height="60" fill="#f4f4f4"/><line x1="490" y1="904" x2="490" y2="964" stroke-width="1.5"/>
-      <circle class="tippflaeche" cx="490" cy="934" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="490" cy="934" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="490" y="942" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">9</text>
     </g>
     <g id="moebel-kuechenzeile" class="moebel" data-nr="10">
       <rect x="36" y="490" width="60" height="280" fill="#e6e6e6"/>
       <circle cx="66" cy="560" r="10" fill="none"/><circle cx="66" cy="590" r="10" fill="none"/>
       <rect x="42" y="690" width="48" height="70" fill="#ffffff"/>
-      <circle class="tippflaeche" cx="66" cy="630" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="66" cy="630" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="66" y="638" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">10</text>
     </g>
     <g id="moebel-garderobe" class="moebel" data-nr="11">
       <rect x="284" y="640" width="35" height="100" fill="#c9a77c"/>
-      <circle class="tippflaeche" cx="310" cy="690" r="45" fill="transparent" stroke="none"/>
-      <circle class="pin" cx="310" cy="690" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
-      <text x="310" y="698" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">11</text>
     </g>
   </g>
   <g stroke="#666" stroke-width="2"><line x1="40" y1="990" x2="140" y2="990"/><line x1="40" y1="984" x2="40" y2="996"/><line x1="140" y1="984" x2="140" y2="996"/></g>
