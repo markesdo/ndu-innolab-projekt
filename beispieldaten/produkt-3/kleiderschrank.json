@@ -1,21 +1,93 @@
 {
-  "hinweis": "Beispieldaten für den Prototyp – bis eigene Fotos da sind. Bilder: bilder/<id>.jpg (Platzhalter, wenn die Datei fehlt).",
+  "hinweis": "Beispieldaten für den Prototyp – bis eigene Fotos da sind. Bilder: bilder/<id>.jpg, KI-generiert (OpenAI gpt-image-2), keine echten Kleidungsstücke.",
   "teile": [
-    { "id": "blazer-blau", "name": "Blauer Blazer", "art": "Oberteil-Jacke", "farbe": "dunkelblau", "foermlich": 3 },
-    { "id": "hose-schwarz", "name": "Schwarze Hose", "art": "Hose", "farbe": "schwarz", "foermlich": 3 },
-    { "id": "hemd-gestreift", "name": "Gestreiftes Hemd", "art": "Oberteil", "farbe": "weiß-blau", "foermlich": 3 },
-    { "id": "bluse-weiss", "name": "Weiße Bluse", "art": "Oberteil", "farbe": "weiß", "foermlich": 3 },
-    { "id": "chino-beige", "name": "Beige Chino", "art": "Hose", "farbe": "beige", "foermlich": 2 },
-    { "id": "pullover-grau", "name": "Grauer Strickpullover", "art": "Oberteil", "farbe": "grau", "foermlich": 2 },
-    { "id": "jeans-dunkel", "name": "Dunkle Jeans", "art": "Hose", "farbe": "dunkelblau", "foermlich": 1 },
-    { "id": "tshirt-weiss", "name": "Weißes T-Shirt", "art": "Oberteil", "farbe": "weiß", "foermlich": 1 },
-    { "id": "loafer-braun", "name": "Braune Loafer", "art": "Schuhe", "farbe": "braun", "foermlich": 3 },
-    { "id": "sneaker-weiss", "name": "Weiße Sneaker", "art": "Schuhe", "farbe": "weiß", "foermlich": 1 }
+    {
+      "id": "blazer-blau",
+      "name": "Blauer Blazer",
+      "art": "Oberteil-Jacke",
+      "farbe": "dunkelblau",
+      "foermlich": 3
+    },
+    {
+      "id": "hose-schwarz",
+      "name": "Schwarze Hose",
+      "art": "Hose",
+      "farbe": "schwarz",
+      "foermlich": 3
+    },
+    {
+      "id": "hemd-gestreift",
+      "name": "Gestreiftes Hemd",
+      "art": "Oberteil",
+      "farbe": "weiß-blau",
+      "foermlich": 3
+    },
+    {
+      "id": "bluse-weiss",
+      "name": "Weiße Bluse",
+      "art": "Oberteil",
+      "farbe": "weiß",
+      "foermlich": 3
+    },
+    {
+      "id": "chino-beige",
+      "name": "Beige Chino",
+      "art": "Hose",
+      "farbe": "beige",
+      "foermlich": 2
+    },
+    {
+      "id": "pullover-grau",
+      "name": "Grauer Strickpullover",
+      "art": "Oberteil",
+      "farbe": "grau",
+      "foermlich": 2
+    },
+    {
+      "id": "jeans-dunkel",
+      "name": "Dunkle Jeans",
+      "art": "Hose",
+      "farbe": "dunkelblau",
+      "foermlich": 1
+    },
+    {
+      "id": "tshirt-weiss",
+      "name": "Weißes T-Shirt",
+      "art": "Oberteil",
+      "farbe": "weiß",
+      "foermlich": 1
+    },
+    {
+      "id": "loafer-braun",
+      "name": "Braune Loafer",
+      "art": "Schuhe",
+      "farbe": "braun",
+      "foermlich": 3
+    },
+    {
+      "id": "sneaker-weiss",
+      "name": "Weiße Sneaker",
+      "art": "Schuhe",
+      "farbe": "weiß",
+      "foermlich": 1
+    }
   ],
   "anlaesse": [
-    { "id": "kundentermin", "name": "Kundentermin", "foermlich_min": 3 },
-    { "id": "buero", "name": "Bürotag", "foermlich_min": 2 },
-    { "id": "frei", "name": "Freizeit", "foermlich_min": 1 }
+    {
+      "id": "kundentermin",
+      "name": "Kundentermin",
+      "foermlich_min": 3
+    },
+    {
+      "id": "buero",
+      "name": "Bürotag",
+      "foermlich_min": 2
+    },
+    {
+      "id": "frei",
+      "name": "Freizeit",
+      "foermlich_min": 1
+    }
   ],
   "regel": "Für einen Anlass: je ein Teil aus Oberteil-Jacke (falls passend), Oberteil und Hose mit foermlich >= foermlich_min; eine Kombination, die noch nie gewählt wurde, zuerst.",
   "hoehepunkt_text": "Heute: blauer Blazer, schwarze Hose, gestreiftes Hemd. So hast du das noch nie getragen."
