@@ -12,6 +12,6 @@ Die Person hat die Vorschau geprüft und sagt damit „Passt, merge“. Arbeite 
 6. Sag zum Schluss:
    - die Live-Adresse („Das ist jetzt live: …“),
    - das nächste Issue aus der Zeile „Reihenfolge:“ in der Projektbeschreibung,
-   - „Jetzt /usage ansehen, dann /clear – danach /ndu-issue [nächste Kennung].“
+   - „Jetzt /clear – danach /ndu-issue [nächste Kennung].“
 
 Beginn das nächste Issue nicht selbst.
