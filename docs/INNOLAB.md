@@ -52,5 +52,5 @@ Dann warte auf „Passt, merge“.
 
 - Konflikte: anhalten und erklären, nie still auflösen.
 - Keine Rechte selbst erweitern: `.claude/settings.json` fasst du nicht an.
-- Keine Subagenten, außer für die Prüfung oben.
+- Keine Subagenten, außer für die Prüfung oben und wenn die Person `/ndu-beratung` eingibt.
 - Aus `CLAUDE.md` gilt weiter: Datenbank nur nach Okay, nie Secrets in den Code, Schlüssel nur in `.env.local` und in den Environment Variables bei Vercel (nie im Terminal exportieren), nie `git push --force`, nur das Projekt aus der Zeile „Issues: Linear ·“, keine fremden Issues.
