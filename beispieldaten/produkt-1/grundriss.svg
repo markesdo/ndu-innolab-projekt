@@ -1,39 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" font-family="system-ui, sans-serif">
-  <title>Beispiel: eingerichteter 2D-Grundriss, Top 7, 2 Zimmer, 58 m² (Beispieldaten, nicht echt)</title>
-  <!-- Maßstab: 100 px = 1 m. Jedes Möbel hat id="moebel-…" und data-masse (B × T × H in cm) zum Antippen. -->
-  <rect x="0" y="0" width="1000" height="700" fill="#ffffff"/>
-  <g fill="none" stroke="#222" stroke-width="8">
-    <rect x="20" y="20" width="960" height="660"/>
-    <line x1="560" y1="20" x2="560" y2="420"/>
-    <line x1="20" y1="420" x2="420" y2="420"/>
-    <line x1="560" y1="420" x2="980" y2="420"/>
-    <line x1="420" y1="420" x2="420" y2="680"/>
-    <line x1="700" y1="420" x2="700" y2="680"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" font-family="system-ui, -apple-system, sans-serif">
+  <title>Beispiel: eingerichteter 2D-Grundriss, Top 7, 2 Zimmer, 60 m² (Beispieldaten, nicht echt)</title>
+  <!-- Maßstab: 100 Einheiten = 1 m. Jedes Möbel ist eine Gruppe id="moebel-…" mit einem Pin (Nummer = "nr" in wohnung.json). Name, Maße und Platz stehen nur in wohnung.json. Der unsichtbare Kreis class="tippflaeche" (r 45) ist die Tippfläche, auf dem Handy etwa 44 px. -->
+  <rect width="700" height="1000" fill="#ffffff"/>
+  <g stroke="none">
+    <rect x="30" y="30" width="640" height="450" fill="#f6f1ea"/>
+    <rect x="30" y="480" width="250" height="310" fill="#f3f3f1"/>
+    <rect x="30" y="790" width="250" height="180" fill="#eef2f4"/>
+    <rect x="280" y="480" width="120" height="490" fill="#f6f1ea"/>
+    <rect x="400" y="480" width="270" height="490" fill="#f6f1ea"/>
   </g>
-  <g fill="#ffffff" stroke="none">
-    <rect x="556" y="180" width="8" height="90"/>
-    <rect x="300" y="416" width="90" height="8"/>
-    <rect x="600" y="416" width="80" height="8"/>
-    <rect x="740" y="416" width="90" height="8"/>
+  <g fill="none" stroke="#2b2b2b" stroke-linecap="square">
+    <rect x="30" y="30" width="640" height="940" stroke-width="12"/>
+    <line x1="30" y1="480" x2="670" y2="480" stroke-width="8"/>
+    <line x1="280" y1="480" x2="280" y2="970" stroke-width="8"/>
+    <line x1="400" y1="480" x2="400" y2="970" stroke-width="8"/>
+    <line x1="30" y1="790" x2="280" y2="790" stroke-width="8"/>
   </g>
-  <g font-size="22" fill="#666">
-    <text x="40" y="55">Wohnzimmer · 22 m²</text>
-    <text x="580" y="55">Schlafzimmer · 15 m²</text>
-    <text x="40" y="455">Küche · 9 m²</text>
-    <text x="440" y="455">Flur · 6 m²</text>
-    <text x="720" y="455">Bad · 6 m²</text>
+  <g stroke="#2b2b2b" stroke-width="1.5" fill="#dbe9f3">
+    <rect x="380" y="24" width="220" height="12"/>
+    <line x1="380" y1="30.0" x2="600" y2="30.0"/>
+    <rect x="24" y="150" width="12" height="200"/>
+    <line x1="30.0" y1="150" x2="30.0" y2="350"/>
+    <rect x="24" y="560" width="12" height="140"/>
+    <line x1="30.0" y1="560" x2="30.0" y2="700"/>
+    <rect x="664" y="500" width="12" height="80"/>
+    <line x1="670.0" y1="500" x2="670.0" y2="580"/>
+    <rect x="570" y="964" width="80" height="12"/>
+    <line x1="570" y1="970.0" x2="650" y2="970.0"/>
   </g>
-  <g stroke="#555" stroke-width="2" font-size="16" fill="#333">
-    <g id="moebel-sofa" data-name="Sofa „Lund“, dreisitzig" data-masse="220 × 95 × 82 cm"><rect x="60" y="300" width="220" height="95" rx="12" fill="#d9c8b4"/><text x="120" y="353" stroke="none">Sofa</text></g>
-    <g id="moebel-couchtisch" data-name="Couchtisch Eiche, rund" data-masse="80 × 80 × 40 cm"><circle cx="170" cy="220" r="40" fill="#c9a77c"/><text x="135" y="225" stroke="none">Tisch</text></g>
-    <g id="moebel-sessel" data-name="Sessel, Bouclé" data-masse="75 × 80 × 78 cm"><rect x="330" y="180" width="75" height="80" rx="14" fill="#e8e2d6"/><text x="338" y="225" stroke="none">Sessel</text></g>
-    <g id="moebel-sideboard" data-name="Sideboard, weiß" data-masse="180 × 45 × 75 cm"><rect x="60" y="80" width="180" height="45" fill="#f1f1f1"/><text x="110" y="108" stroke="none">Sideboard</text></g>
-    <g id="moebel-esstisch" data-name="Esstisch für vier" data-masse="140 × 80 × 75 cm"><rect x="360" y="300" width="140" height="80" fill="#c9a77c"/><text x="385" y="345" stroke="none">Esstisch</text></g>
-    <g id="moebel-stehlampe" data-name="Stehlampe, Messing" data-masse="40 × 40 × 160 cm"><circle cx="300" cy="110" r="20" fill="#f3d98b"/></g>
-    <g id="moebel-bett" data-name="Doppelbett mit Kopfteil" data-masse="160 × 200 × 95 cm"><rect x="680" y="120" width="160" height="200" rx="6" fill="#dfe7ef"/><text x="725" y="225" stroke="none">Bett</text></g>
-    <g id="moebel-kleiderschrank" data-name="Kleiderschrank, zwei Türen" data-masse="120 × 60 × 220 cm"><rect x="840" y="340" width="120" height="60" fill="#ece5da"/><text x="855" y="375" stroke="none">Schrank</text></g>
-    <g id="moebel-nachttisch" data-name="Nachttisch" data-masse="45 × 40 × 50 cm"><rect x="630" y="120" width="45" height="40" fill="#c9a77c"/></g>
-    <g id="moebel-kuechenzeile" data-name="Küchenzeile mit Kühlschrank" data-masse="280 × 60 × 90 cm"><rect x="40" y="610" width="280" height="60" fill="#e5e5e5"/><text x="120" y="645" stroke="none">Küchenzeile</text></g>
-    <g id="moebel-garderobe" data-name="Garderobe mit Bank" data-masse="100 × 35 × 180 cm"><rect x="440" y="630" width="100" height="35" fill="#ece5da"/><text x="450" y="653" stroke="none">Garderobe</text></g>
+  <g>
+    <rect x="295" y="963.0" width="90" height="14" fill="#ffffff"/>
+    <line x1="295" y1="970" x2="295" y2="880" stroke="#2b2b2b" stroke-width="3"/>
+    <path d="M 295 880 A 90 90 0 0 1 385 970" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="300" y="475.0" width="80" height="10" fill="#ffffff"/>
+    <line x1="300" y1="480" x2="300" y2="560" stroke="#2b2b2b" stroke-width="3"/>
+    <path d="M 300 560 A 80 80 0 0 0 380 480" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="150" y="475.0" width="80" height="10" fill="#ffffff"/>
+    <line x1="150" y1="480" x2="150" y2="560" stroke="#2b2b2b" stroke-width="3"/>
+    <path d="M 150 560 A 80 80 0 0 0 230 480" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="275.0" y="820" width="10" height="80" fill="#ffffff"/>
+    <line x1="280" y1="820" x2="200" y2="820" stroke="#2b2b2b" stroke-width="3"/>
+    <path d="M 200 820 A 80 80 0 0 0 280 900" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="395.0" y="520" width="10" height="80" fill="#ffffff"/>
+    <line x1="400" y1="520" x2="480" y2="520" stroke="#2b2b2b" stroke-width="3"/>
+    <path d="M 480 520 A 80 80 0 0 1 400 600" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 4"/>
   </g>
+  <text x="340" y="994" font-size="18" fill="#666" text-anchor="middle">Eingang</text>
+  <g fill="#ffffff" stroke="#7a7a7a" stroke-width="2">
+    <rect x="38" y="874" width="90" height="90"/><line x1="38" y1="874" x2="128" y2="964" stroke-width="1"/><line x1="128" y1="874" x2="38" y2="964" stroke-width="1"/>
+    <rect x="140" y="796" width="60" height="40" rx="8"/><ellipse cx="170" cy="814" rx="20" ry="12"/>
+    <rect x="150" y="944" width="40" height="18" rx="3"/><ellipse cx="170" cy="922" rx="18" ry="24"/>
+  </g>
+  <g font-size="22" fill="#5f5f5f">
+    <text x="50" y="446" font-weight="600">Wohnzimmer</text><text x="50" y="470" font-size="18">28,8 m²</text>
+    <text x="110" y="722" font-weight="600">Küche</text><text x="110" y="746" font-size="18">7,8 m²</text>
+    <text x="150" y="866" font-weight="600">Bad</text><text x="150" y="890" font-size="18">4,5 m²</text>
+    <text x="292" y="800" font-weight="600">Flur</text><text x="292" y="824" font-size="18">5,9 m²</text>
+    <text x="420" y="854" font-weight="600">Schlafzimmer</text><text x="420" y="878" font-size="18">13,2 m²</text>
+  </g>
+  <g stroke="#6b6b6b" stroke-width="2">
+    <g id="moebel-sofa" class="moebel" data-nr="1">
+      <rect x="90" y="38" width="240" height="95" rx="12" fill="#d9c8b4"/>
+      <rect x="90" y="38" width="240" height="24" rx="10" fill="#c9b49c"/>
+      <circle class="tippflaeche" cx="210" cy="95" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="210" cy="95" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="210" y="103" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">1</text>
+    </g>
+    <g id="moebel-couchtisch" class="moebel" data-nr="2">
+      <circle cx="210" cy="220" r="40" fill="#c9a77c"/>
+      <circle class="tippflaeche" cx="210" cy="220" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="210" cy="220" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="210" y="228" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">2</text>
+    </g>
+    <g id="moebel-sessel" class="moebel" data-nr="3">
+      <rect x="300" y="190" width="75" height="80" rx="14" fill="#e8e2d6"/>
+      <circle class="tippflaeche" cx="337" cy="230" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="337" cy="230" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="337" y="238" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">3</text>
+    </g>
+    <g id="moebel-stehlampe" class="moebel" data-nr="4">
+      <circle cx="60" cy="62" r="20" fill="#e3c77a"/>
+      <circle class="tippflaeche" cx="60" cy="62" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="60" cy="62" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="60" y="70" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">4</text>
+    </g>
+    <g id="moebel-esstisch" class="moebel" data-nr="5">
+      <rect x="470" y="210" width="45" height="45" rx="6" fill="#d8bf98"/><rect x="470" y="345" width="45" height="45" rx="6" fill="#d8bf98"/><rect x="525" y="210" width="45" height="45" rx="6" fill="#d8bf98"/><rect x="525" y="345" width="45" height="45" rx="6" fill="#d8bf98"/>
+      <rect x="450" y="260" width="140" height="80" rx="4" fill="#c9a77c"/>
+      <circle class="tippflaeche" cx="520" cy="300" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="520" cy="300" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="520" y="308" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">5</text>
+    </g>
+    <g id="moebel-sideboard" class="moebel" data-nr="6">
+      <rect x="619" y="60" width="45" height="180" fill="#f4f4f4"/>
+      <circle class="tippflaeche" cx="641" cy="150" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="641" cy="150" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="641" y="158" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">6</text>
+    </g>
+    <g id="moebel-bett" class="moebel" data-nr="7">
+      <rect x="464" y="640" width="200" height="160" rx="6" fill="#efe9df"/>
+      <rect x="650" y="640" width="14" height="160" fill="#b89f80"/>
+      <rect x="600" y="652" width="44" height="64" rx="8" fill="#ffffff"/><rect x="600" y="724" width="44" height="64" rx="8" fill="#ffffff"/>
+      <circle class="tippflaeche" cx="545" cy="720" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="545" cy="720" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="545" y="728" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">7</text>
+    </g>
+    <g id="moebel-nachttisch" class="moebel" data-nr="8">
+      <rect x="624" y="590" width="40" height="45" fill="#c9a77c"/>
+      <circle class="tippflaeche" cx="644" cy="612" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="644" cy="612" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="644" y="620" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">8</text>
+    </g>
+    <g id="moebel-kleiderschrank" class="moebel" data-nr="9">
+      <rect x="430" y="904" width="120" height="60" fill="#f4f4f4"/><line x1="490" y1="904" x2="490" y2="964" stroke-width="1.5"/>
+      <circle class="tippflaeche" cx="490" cy="934" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="490" cy="934" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="490" y="942" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">9</text>
+    </g>
+    <g id="moebel-kuechenzeile" class="moebel" data-nr="10">
+      <rect x="36" y="490" width="60" height="280" fill="#e6e6e6"/>
+      <circle cx="66" cy="560" r="10" fill="none"/><circle cx="66" cy="590" r="10" fill="none"/>
+      <rect x="42" y="690" width="48" height="70" fill="#ffffff"/>
+      <circle class="tippflaeche" cx="66" cy="630" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="66" cy="630" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="66" y="638" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">10</text>
+    </g>
+    <g id="moebel-garderobe" class="moebel" data-nr="11">
+      <rect x="284" y="640" width="35" height="100" fill="#c9a77c"/>
+      <circle class="tippflaeche" cx="310" cy="690" r="45" fill="transparent" stroke="none"/>
+      <circle class="pin" cx="310" cy="690" r="22" fill="#2b4c7e" stroke="#ffffff" stroke-width="3"/>
+      <text x="310" y="698" font-size="22" font-weight="700" fill="#ffffff" stroke="none" text-anchor="middle">11</text>
+    </g>
+  </g>
+  <g stroke="#666" stroke-width="2"><line x1="40" y1="990" x2="140" y2="990"/><line x1="40" y1="984" x2="40" y2="996"/><line x1="140" y1="984" x2="140" y2="996"/></g>
+  <text x="150" y="996" font-size="16" fill="#666">1 m</text>
 </svg>
