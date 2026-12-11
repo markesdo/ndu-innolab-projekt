@@ -17,17 +17,15 @@
       "Bash(git checkout:*)",
       "Bash(git restore:*)",
       "Bash(git stash:*)",
-      "Bash(git push -u origin:*)",
-      "Bash(git switch:*)",
-      "Bash(git branch:*)",
-      "Bash(git fetch:*)",
       "Bash(git revert:*)",
       "Bash(gh pr create:*)",
       "Bash(gh pr view:*)",
       "Bash(gh pr list:*)",
       "Bash(gh pr checks:*)",
-      "Bash(gh pr merge:*)",
-      "Bash(gh repo view:*)"
+      "Bash(gh repo view:*)",
+      "Bash(git fetch)",
+      "Bash(git branch --show-current)",
+      "Bash(git switch main)"
     ],
     "deny": [
       "Bash(git push --force:*)",
