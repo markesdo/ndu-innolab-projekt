@@ -12,7 +12,7 @@ Fehlt eine Kennung, frag danach und warte. Wähl nie selbst ein Issue.
 3. Nach „Okay“ (INNOLAB.md, „Nach ‚Okay‘ zum Plan“): In Progress, Branch, bauen, Belege je Kriterium und je Zeile der Definition of Done, Prüfung bei Login/Datenbank/Formular, Commit ohne Secrets, Push, Pull Request, In Review mit Kommentar.
 4. Zum Schluss, in einfachen Worten:
    - die lokale Adresse und die Vorschau-Adresse von Vercel,
-   - je Akzeptanzkriterium, was die Person am Handy sehen soll,
-   - der Satz: „Prüf die Vorschau am Handy. Passt alles: /ndu-merge. Sonst sag mir in deinen Worten, was anders sein soll – sonst ändere ich nichts.“
+   - je Akzeptanzkriterium, was die Person in der Vorschau sehen soll,
+   - der Satz: „Prüf die Vorschau im Browser (für die Handy-Ansicht das Fenster schmal ziehen). Passt alles: /ndu-merge. Sonst sag mir in deinen Worten, was anders sein soll – sonst ändere ich nichts.“
 
 Nicht mergen. Kein nächstes Issue beginnen.
