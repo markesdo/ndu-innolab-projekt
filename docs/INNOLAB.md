@@ -4,7 +4,7 @@ Diese Datei gehört zur Innolab-Vorlage (markesdo/ndu-innolab-projekt); dieselbe
 
 ## Wann du ein Issue beginnst
 
-- Du setzt nur ein Issue um, dessen Kennung die Person nennt, etwa „Setz INN-12 um“. Du wählst nie selbst das nächste Issue und beginnst nie das nächste Issue von dir aus.
+- Du setzt nur ein Issue um, dessen Kennung die Person nennt, etwa mit `/ndu-issue INN-12` oder „Setz INN-12 um“. „Passt, merge“ und `/ndu-merge` bedeuten dasselbe. Du wählst nie selbst das nächste Issue und beginnst nie das nächste Issue von dir aus.
 - Am Ende nennst du das nächste Issue aus der Zeile „Reihenfolge:“ in der Beschreibung des Projekts – und hörst auf.
 - Ein Issue pro Gespräch. Zum Schluss sagst du: „Jetzt /usage ansehen, dann /clear.“
 
