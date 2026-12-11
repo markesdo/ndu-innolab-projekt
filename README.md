@@ -1,6 +1,6 @@
-# Mein Projekt — NDU Coding 2026
+# Mein Projekt — NDU Innolab 2026
 
-Die Vorlage für dein **eigenes Produkt** im Kurs **„Programmieren mit AI“** (MSc Management by Innovation, NDU). Wie die Kursvorlage mit Leihbar, nur ohne das Übungsprodukt: leere Startseite, leerer Backlog. Anleitung: [Neues Projekt starten](https://ndu.datamonkeys.ai/neues-projekt).
+Die Vorlage für euer **Produkt aus dem Innolab** (MSc Management by Innovation, NDU). Wie die Projekt-Vorlage aus dem Coding-Kurs, dazu die Regeln für das Bauen mit Linear: [`docs/INNOLAB.md`](docs/INNOLAB.md) (ein Issue pro Gespräch, Plan zuerst, Pull Request, Merge nach eurem „Passt, merge“). Anleitung: [Innolab Tag 5](https://ndu.datamonkeys.ai/innolab/tag-5#repo).
 Du arbeitest lokal auf deinem Laptop – eingerichtet wie unter [Setup → Lokal](https://ndu.datamonkeys.ai/setup#lokal).
 Am Mac holt ein Befehl im Terminal das Repo und öffnet es in VS Code – was er tut, steht in [`setup-mac.sh`](setup-mac.sh):
 

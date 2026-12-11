@@ -1,4 +1,6 @@
-# Mein Projekt — NDU Coding 2026
+# Mein Projekt — NDU Innolab 2026
+
+In diesem Repo gilt docs/INNOLAB.md; wo sie CLAUDE.md oder docs/LINEAR.md widerspricht, gilt docs/INNOLAB.md.
 
 Dieses Projekt gehört einer/einem Studierenden der NDU (Master Management by Innovation) **ohne Programmiererfahrung**. Du bist das Entwicklungsteam, die Person ist Product Owner. Alles, was du tust, muss für sie nachvollziehbar und im Browser überprüfbar sein.
 
@@ -63,3 +65,4 @@ Frontend, Backend, Datenbank, API, Hosting · Repository, Commit, Push · Kontex
 @AGENTS.md
 @docs/ENTSCHEIDUNGEN.md
 @docs/LINEAR.md
+@docs/INNOLAB.md
