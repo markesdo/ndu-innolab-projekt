@@ -1,6 +1,6 @@
 ---
 description: Ein Issue aus Linear umsetzen – Plan zeigen, nach „Okay“ bauen bis zum Pull Request mit Vorschau-Link (nach docs/INNOLAB.md)
-argument-hint: "[Kennung, z. B. INN-5] [optional: Link zum Entwurf aus Claude Design]"
+argument-hint: "[Kennung, z. B. INN-5]"
 ---
 
 Setz das Issue $ARGUMENTS um – genau nach `docs/INNOLAB.md`. Die Regeln dort gelten vollständig; hier nur der Ablauf zum Mitlesen.
@@ -8,7 +8,7 @@ Setz das Issue $ARGUMENTS um – genau nach `docs/INNOLAB.md`. Die Regeln dort g
 Fehlt eine Kennung, frag danach und warte. Wähl nie selbst ein Issue.
 
 1. **Vorab** (INNOLAB.md, „Vorab, bevor du planst“): `main`, sauber, `git pull`; Modell nennen; Issue und Projektbeschreibung über den Linear-MCP lesen; bei Speichern den Supabase-MCP prüfen; keine neuen externen Dienste ohne Eintrag in `docs/ENTSCHEIDUNGEN.md`.
-2. **Plan**, höchstens sechs Zeilen: welche Screens, welche Knöpfe, wie du jedes Akzeptanzkriterium belegst, offene Fragen. Steht ein Link aus Claude Design in den Argumenten, lies ihn zuerst. **Dann warte auf „Okay“.**
+2. **Plan**, höchstens sechs Zeilen: welche Screens, welche Knöpfe, wie du jedes Akzeptanzkriterium belegst, offene Fragen. Steht im Issue eine Zeile `Entwurf:` (oder ein Link in den Argumenten), lies den Entwurf zuerst – Figma über den Figma-MCP, Claude Design mit dem Artifact-Werkzeug. **Dann warte auf „Okay“.**
 3. Nach „Okay“ (INNOLAB.md, „Nach ‚Okay‘ zum Plan“): In Progress, Branch, bauen, Belege je Kriterium und je Zeile der Definition of Done, Prüfung bei Login/Datenbank/Formular, Commit ohne Secrets, Push, Pull Request, In Review mit Kommentar.
 4. Zum Schluss, in einfachen Worten:
    - die lokale Adresse und die Vorschau-Adresse von Vercel,
