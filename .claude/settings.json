@@ -32,6 +32,11 @@
       "Bash(npx vercel:*)",
       "Bash(vercel:*)",
       "mcp__plugin_linear_linear",
+      "mcp__supabase__list_organizations",
+      "mcp__supabase__get_organization",
+      "mcp__supabase__list_projects",
+      "mcp__supabase__get_project",
+      "mcp__supabase__get_publishable_keys",
       "mcp__supabase__list_tables",
       "mcp__supabase__list_migrations",
       "mcp__supabase__list_extensions",
@@ -57,7 +62,8 @@
     ]
   },
   "enabledMcpjsonServers": [
-    "context7"
+    "context7",
+    "supabase"
   ],
   "hooks": {
     "PreToolUse": [
